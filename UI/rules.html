@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ee">
+  <title>Scoring rules | PT Calculator</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="rules-shell">
+    <header class="rules-topbar">
+      <a class="rules-back" href="./index.html">← Back to PT Calculator</a>
+      <span class="rules-source">FREE FIRE · TOURNAMENT SCORING</span>
+    </header>
+
+    <section class="rules-hero" aria-labelledby="page-title">
+      <p class="eyebrow">The quick guide</p>
+      <h1 id="page-title">Scoring <span>rules</span></h1>
+      <p class="rules-hero-copy">Here’s how match points, Champion Rush, and tie-breaks are worked out in your standings.</p>
+      <div class="rules-formula">
+        <span>Match score</span>
+        <strong>Placement points + kills</strong>
+      </div>
+    </section>
+
+    <section class="rules-section" aria-labelledby="placement-heading">
+      <div class="rules-section-heading">
+        <h2 id="placement-heading">Points by placement</h2>
+        <p>Your tournament total is the sum of your match scores.</p>
+      </div>
+      <div class="placement-layout">
+        <div class="rules-card">
+          <div class="table-scroll">
+            <table class="placement-table">
+              <thead>
+                <tr><th scope="col">Finish</th><th scope="col">Points</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1st</td><td>12</td></tr>
+                <tr><td>2nd</td><td>9</td></tr>
+                <tr><td>3rd</td><td>8</td></tr>
+                <tr><td>4th</td><td>7</td></tr>
+                <tr><td>5th</td><td>6</td></tr>
+                <tr><td>6th</td><td>5</td></tr>
+                <tr><td>7th</td><td>4</td></tr>
+                <tr><td>8th</td><td>3</td></tr>
+                <tr><td>9th</td><td>2</td></tr>
+                <tr><td>10th</td><td>1</td></tr>
+                <tr><td>11th–12th</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <aside class="rules-card kill-point-card">
+          <h3>Kills count too</h3>
+          <div class="kill-point-value">+1</div>
+          <p>Each kill adds one point to your match score. For multiple rounds, enter counts like <strong>1+2+6</strong>.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="rules-grid">
+      <section class="rules-card" aria-labelledby="rush-heading">
+        <div class="rules-card-title">
+          <span class="rules-number" aria-hidden="true">01</span>
+          <h2 id="rush-heading">Champion Rush</h2>
+        </div>
+        <p>A team can claim Champion Rush by reaching the points threshold, then winning a later match.</p>
+        <ol class="rush-steps">
+          <li>Finish a match with at least <strong>60 cumulative points</strong>.</li>
+          <li>Earn a Booyah in a match after reaching 60. A Booyah in the match that first takes you to 60 does not count.</li>
+          <li>The first team to meet both conditions ranks first, regardless of total points.</li>
+        </ol>
+      </section>
+
+      <section class="rules-card" aria-labelledby="tie-heading">
+        <div class="rules-card-title">
+          <span class="rules-number" aria-hidden="true">02</span>
+          <h2 id="tie-heading">When points are tied</h2>
+        </div>
+        <p>Standings use these tie-breaks in order:</p>
+        <ol class="rules-tiebreaks">
+          <li>Most Booyahs across the phase.</li>
+          <li>Most accumulated kills.</li>
+          <li>Best placement in the latest match shared by every team in the tie.</li>
+        </ol>
+        <p class="rules-tip">If there is no match shared by all tied teams, the calculator leaves them tied for tournament administration to resolve.</p>
+      </section>
+    </div>
+
+    <section class="rules-section rules-card" aria-labelledby="entry-heading">
+      <div class="rules-card-title">
+        <span class="rules-number" aria-hidden="true">03</span>
+        <h2 id="entry-heading">Entering results</h2>
+      </div>
+      <ul class="entry-rules">
+        <li>Use a unique official slot number from 1 to 12 for each team.</li>
+        <li>Enter each team’s placement and kills for every match.</li>
+        <li>Leave placement blank when a team did not play; that team must have zero kills for that match.</li>
+        <li>Each match needs at least one placement, and every listed team must have a result in at least one match.</li>
+      </ul>
+    </section>
+
+    <footer class="rules-reference">
+      <span>Based on the Free Fire at EWC 2026 Official Rulebook, sections 5.4 and 5.5.</span>
+      <a href="./index.html">Return to calculator</a>
+    </footer>
+  </main>
+</body>
+</html>

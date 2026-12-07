@@ -1,5 +1,19 @@
 # Free Fire Tournament Rules
 
+## Web interface
+
+The static website is in the `UI` folder.
+
+### Upload to Cloudflare Pages
+
+Create a Cloudflare Pages project and upload the contents of `PT_CALCULATOR\UI` as the site's assets. No build command or server is required; the calculator runs in the browser.
+
+### Run locally with Python
+
+Run `python Calculator.py` from the `PT_CALCULATOR` folder. It starts the local server and opens the interface in your browser.
+
+To build a Windows application folder, run `build_windows.bat`. It creates `Executable\PTCalculator\PTCalculator.exe`; launch the executable to start the calculator and open its interface. Building requires Python and pip, and the script installs the build tools from `requirements-build.txt`.
+
 Scoring and tie-breaks are based on the **Free Fire at EWC 2026 Official Rulebook**, sections 5.4 and 5.5.
 
 ## Point distribution

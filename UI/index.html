@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ee">
+  <title>PT Calculator | Tournament standings</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-mark"></span> Tournament scoring</p>
+        <h1>PT <span>Calculator</span></h1>
+        <p class="hero-copy">Enter match results and see where every team stands.</p>
+      </div>
+      <a class="rules-link" href="./rules.html">Scoring rules <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section class="panel setup-panel" aria-labelledby="team-heading">
+      <div class="section-heading">
+        <div class="step-number">01</div>
+        <div>
+          <h2 id="team-heading">Teams and matches</h2>
+          <p>Add each team once, then enter its placement and kills for every match.</p>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="roster-table">
+          <thead><tr><th scope="col">Slot</th><th scope="col">Team name</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+          <tbody id="roster"></tbody>
+        </table>
+      </div>
+      <div class="button-row">
+        <button id="add-team" class="button button-secondary" type="button"><span aria-hidden="true">＋</span> Add team</button>
+        <button id="add-match" class="button button-primary" type="button"><span aria-hidden="true">＋</span> Add match</button>
+        <button id="reset" class="button button-quiet" type="button">Reset all</button>
+      </div>
+      <div id="matches" class="matches"></div>
+      <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+      <div class="calculate-row">
+        <button id="calculate" class="button button-primary button-large" type="button">Calculate standings <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="footnote">Placement points, Champion Rush, and tie-breaks follow the Free Fire at EWC 2026 rulebook. Enter multiple kill counts with “+” (for example, 1+2+6).</p>
+    </section>
+
+    <section id="standings-panel" class="panel standings-panel" aria-label="Tournament results" hidden>
+      <div id="leaderboards"></div>
+      <div class="button-row add-match-bottom">
+        <button id="add-match-bottom" class="button button-primary" type="button"><span aria-hidden="true">＋</span> Add match</button>
+      </div>
+    </section>
+
+    <footer>Free Fire tournament points calculator <span>·</span> Match total = placement points + kills<br>© 2026 PT Calculator</footer>
+  </main>
+</body>
+</html>
