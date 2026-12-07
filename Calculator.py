@@ -31,7 +31,7 @@ if getattr(sys, "frozen", False):
     UI_DIRECTORY = RESOURCE_DIRECTORY / "UI"
 else:
     APP_DIRECTORY = Path(__file__).resolve().parent
-    UI_DIRECTORY = APP_DIRECTORY.parent / "UI"
+    UI_DIRECTORY = APP_DIRECTORY / "UI"
 
 app = Flask(__name__)
 
@@ -933,9 +933,13 @@ def rules():
 
 
 @app.get("/ui/")
-@app.get("/ui")
 def ui():
     return send_file(UI_DIRECTORY / "index.html")
+
+
+@app.get("/ui")
+def ui_redirect():
+    return redirect("/ui/")
 
 
 @app.get("/ui/<path:filename>")
